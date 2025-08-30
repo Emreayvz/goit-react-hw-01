@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  width: 550px;
+  height: 550px;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.headertop {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+.username {
+  font-size: 40px;
+  font-weight: 900;
+  color: #fff;
+}
+.tag{
+
+    margin-top: 10px;
+    font-size: 20px;
+}
+.location{
+
+    margin-top: 10px;
+    font-size: 20px;
+}
+.headertop img {
+  width: 40%;
+  background-color: #555555;
+  border-radius: 50%;
+}
+.headerbottom {
+  border-bottom-left-radius: 9px;
+  border-bottom-right-radius: 9px;
+  display: flex;
+  justify-content: space-between;
+  background-color: lightgray;
+  color: #000;
+}
+.listitem {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid gray;
+  border-bottom-left-radius: 9px;
+  border-bottom-right-radius: 9px;
+  padding: 20px 0;
+  width: calc(100% / 3);
+}
+.label {
+  font-size: 30px;
+  font-weight: 500;
+}
+.scores {
+  font-size: 50px;
+  font-weight: 500;
+}

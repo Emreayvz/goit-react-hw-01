@@ -1,0 +1,7 @@
+.FriendList {
+  width: 100%;
+  max-width: 1280px;
+  margin: 50px auto;
+  display: flex;
+  justify-content: space-between;
+}
